@@ -1,0 +1,27 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="WpfTestCollectionViewSource.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="CatalogFile" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">uri.xml</Value>
+    </Setting>
+    <Setting Name="CatalogUrl" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">http://catalog.example.com/dlcatalog/</Value>
+    </Setting>
+    <Setting Name="DefChecksum" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">00000000000000000000000000000000</Value>
+    </Setting>
+    <Setting Name="FtpHost" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">ftp://ftp.example.com</Value>
+    </Setting>
+    <Setting Name="FtpPort" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">21</Value>
+    </Setting>
+    <Setting Name="FtpUser" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">your-ftp-user</Value>
+    </Setting>
+    <Setting Name="FtpPassword" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">your-ftp-password</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

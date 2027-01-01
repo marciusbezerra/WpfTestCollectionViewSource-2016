@@ -40,8 +40,6 @@ The original server addresses and credentials were **replaced with placeholders*
 
 Never commit real credentials.
 
-> **Maintainer note:** the original values are kept in my private repository "private-data".
-
 ## Usage
 
 The catalog is downloaded when the window opens, so `CatalogUrl` must point to a reachable server. With the placeholder value, the application fails at startup.
